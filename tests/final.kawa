@@ -1,0 +1,14 @@
+class a {
+  attribute final int x;
+
+  method void constructor() {
+    this.x = 1;
+  }
+
+  method void changer() {
+    this.x = 2;
+  }
+}
+
+main {
+}

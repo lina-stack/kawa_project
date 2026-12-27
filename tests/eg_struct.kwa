@@ -1,0 +1,32 @@
+var Box a, b;
+
+class Box {
+  attribute int valeur;
+}
+main {
+  a = new Box;
+  b = new Box;
+
+  a.valeur = 7;
+  b.valeur = 7;
+
+  if (a === b) {
+    print(1);
+  } else {
+    print(0);
+  }
+
+  if (a == b) {
+    print(1);
+  } else {
+    print(0);
+  }
+
+  b.valeur = 9;
+
+  if (a =/= b) {
+    print(1);
+  } else {
+    print(0);
+  }
+}

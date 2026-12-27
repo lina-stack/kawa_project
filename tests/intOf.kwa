@@ -1,0 +1,19 @@
+class A {
+}
+
+class B extends A {
+}
+
+main {
+  if (new B instanceof A) {
+    print(1);
+  } else {
+    print(0);
+  }
+
+  if (new A instanceof B) {
+    print(1);
+  } else {
+    print(0);
+  }
+}

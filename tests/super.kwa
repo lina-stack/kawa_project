@@ -1,0 +1,35 @@
+var c objet;
+
+class a {
+  method void constructor() {}
+
+  method int g() {
+    return 10;
+  }
+}
+
+class b extends a {
+  method void constructor() {}
+
+  method int g() {
+    return 20;
+  }
+
+  method int f() {
+    return super.g();
+  }
+
+  method int normale() {
+    return this.g();
+  }
+}
+
+class c extends b {
+  method void constructor() {}
+}
+
+main {
+  objet = new c();
+  print(objet.f());
+  print(objet.normale());
+}

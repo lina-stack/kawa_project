@@ -1,0 +1,16 @@
+var B b;
+
+abstract class A {
+  abstract method int f();
+}
+
+class B extends A {
+  method int f() {
+    return 7;
+  }
+}
+
+main {
+  b = new B;
+  print(b.f());
+}

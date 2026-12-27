@@ -1,0 +1,8 @@
+var int[] nombres;
+
+main {
+  nombres = new int[2];
+  nombres[0] = 4;
+  nombres[1] = 5;
+  print(nombres[0] + nombres[1]);
+}

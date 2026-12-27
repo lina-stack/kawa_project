@@ -1,0 +1,24 @@
+var Testeur testeur;
+var Parent objet;
+
+class Parent {
+}
+
+class Enfant extends Parent {
+}
+
+class Testeur {
+  method int f(Enfant x) {
+    return 2;
+  }
+
+  method int f(Parent x) {
+    return 1;
+  }
+}
+
+main {
+  testeur = new Testeur;
+  objet = new Enfant;
+  print(testeur.f(objet));
+}

@@ -1,0 +1,11 @@
+class A {
+}
+
+main {
+  print(42);
+  if (1 instanceof A) {
+    print(1);
+  } else {
+    print(0);
+  }
+}

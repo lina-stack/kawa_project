@@ -1,0 +1,22 @@
+var compteur a;
+var compteur b;
+
+class compteur {
+  attribute static int valeur = 3;
+
+  method void constructor() {}
+
+  method int lire() {
+    return compteur.valeur;
+  }
+}
+
+main {
+  a = new compteur();
+  b = new compteur();
+
+  print(a.lire());
+  compteur.valeur = 8;
+  print(a.lire());
+  print(b.lire());
+}

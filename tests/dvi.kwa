@@ -1,0 +1,25 @@
+var int g = 4;
+var calcul a;
+var calcul b;
+
+class calcul {
+  attribute int x = g + 6;
+
+  method void constructor() {}
+
+  method int somme(int n) {
+    var int local = n + g;
+    return this.x + local;
+  }
+}
+
+main {
+  a = new calcul();
+  b = new calcul();
+
+  a.x = 20;
+
+  print(b.somme(1));
+  print(a.somme(1));
+  print(a.somme(3));
+}

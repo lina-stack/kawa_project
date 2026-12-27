@@ -1,0 +1,13 @@
+(ocamllex
+ (modules kawalexer))
+
+(menhir
+ (modules kawaparser)
+ (flags --explain --dump)
+ (infer true))
+
+(executable
+ (name kawai)
+ (libraries ocamlgraph)
+ (promote (until-clean))
+ (flags ()))
